@@ -1,0 +1,6 @@
+{
+  "name": "Skylark Drones BI Agent",
+  "description": "Resilient Monday.com Business Intelligence and Data Ingestion Agent for Skylark Drones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
